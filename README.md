@@ -36,6 +36,7 @@ Página de apresentação do Sistema da Escola (marca Corpfy). É estática: nã
   ```
 - **Política de privacidade:** `privacidade.html` diz que o site não usa cookies nem medição. Ligou o GA4? Mude a política no mesmo commit.
 - **Vídeo:** os arquivos chegaram (17/12). O HTML traz só o MP4 16:9, sem poster e com `preload="none"`; o `anim.js` confere com `HEAD` só o arquivo que vai tocar (o 9:16 no celular até 600 px), põe a capa certa (`capa-16x9.jpg`/`capa-9x16.jpg`, que são o quadro final do vídeo, sem legenda) e só mostra os controles nativos depois do primeiro toque. A legenda já vem queimada no MP4, então a faixa `legendas.vtt` **não** tem `default` (senão aparece legenda dupla); ela fica no botão de legendas para quem quiser. Sem o MP4, a capa azul mostra "Vídeo em produção".
+- **Textos que esperam o produto:** recados com "Estou ciente" e "Lembrar quem falta", faltas seguidas para a equipe e matrícula pelo celular com contrato e autorizações assinados já estão escritos em `pendentes_mvp.md`, bloco por bloco, com o lugar exato e a condição para ligar. Nada disso vai ao `index.html` antes de o recurso estar funcionando. O arquivo não é linkado nem entra no sitemap.
 - Depois do deploy, conferir a prévia do link no depurador do Facebook e do LinkedIn.
 
 ## Animações (`s/anim.js`)

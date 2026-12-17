@@ -3,7 +3,7 @@
 > Sistema de gestão escolar da marca Corpfy para escolas e colégios particulares: "a escola inteira, num sistema só", do portão ao boletim, para a direção, a secretaria, os professores e as famílias. Implantação acompanhada pela nossa equipe, do equipamento do portão aos primeiros dias de aula.
 
 ## Portão e chamada
-- Catraca com rosto ou digital. Cartão e QR começam desligados (podem ser emprestados); só por exceção, aluno por aluno, com motivo.
+- Catraca com rosto ou digital, que abre de verdade: não é só registro de presença. Cartão e QR começam desligados (podem ser emprestados); só por exceção, aluno por aluno, com motivo.
 - Painel ao vivo: quem passou pela catraca, quem não veio e quem se atrasou. Também pode ficar na TV da secretaria.
 - Chamada montada pela entrada; o professor confere. Na Educação Infantil, a professora registra a entrada da turma de uma vez.
 - A secretaria libera quem o leitor não reconheceu e a saída dos pequenos, vendo quem pode buscar.
@@ -12,7 +12,7 @@
 - Aviso de entrada e saída à família pelo WhatsApp: nome e hora, sem foto, aos responsáveis indicados, nunca ao restrito.
 - App da escola para secretaria, direção, professor e família (a família entra com um código, sem senha).
 - Notas e a conta do boletim pela regra da escola (média mínima, recuperação, arredondamento, período); a família só vê depois que a secretaria publica. Boletim no modelo do colégio.
-- Simulado: cartão impresso com nome e turma, corrigido pela foto do celular ou por scanner comum; dúvida vai para "Confira". A família não vê.
+- Simulado sem leitora óptica: cartão impresso com nome e turma, corrigido pela foto do celular ou por scanner comum; dúvida vai para "Confira". A família não vê.
 - Reunião online, relatório de desenvolvimento do Infantil, carômetro e calendário de provas.
 
 ## Outras frentes
