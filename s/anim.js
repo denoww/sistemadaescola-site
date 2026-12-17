@@ -282,13 +282,45 @@ function cenaUmaVez(raiz,armar,rodar,finalizar){
   }
 })();
 
-/* ================= menu (details): fecha ao tocar num item, fora dele ou no Esc =================
-   Sem isto o menu ficava aberto por cima do conteúdo depois de ir para a seção. Não trava a rolagem do body. */
+/* ================= menu (details) =================
+   Celular (≤760px): painel de tela cheia; trava a rolagem do fundo só enquanto aberto (classe menu-aberto no <html>,
+   tirada em TODO fechamento pelo evento toggle), foco preso no painel e devolvido ao botão.
+   Tablet: lista suspensa. Fecha ao tocar num item, no ×, fora dele ou no Esc. Sem JS: <details> puro. */
 (function(){
   var m=$('.menu');if(!m)return;
-  $$('a',m).forEach(function(a){a.addEventListener('click',function(){m.open=false})});
-  d.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false});
-  d.addEventListener('keydown',function(e){if(m.open&&(e.key==='Escape'||e.key==='Esc')){m.open=false;var s=$('summary',m);s&&s.focus()}});
+  var s=$('summary',m),p=$('.menu-painel',m),x=$('.mp-x',m);
+  var cel=window.matchMedia?matchMedia('(max-width:760px)'):{matches:false};
+  function folha(){return cel.matches}
+  function fechar(foco){
+    if(!m.open)return;
+    if(folha()&&MOV&&!m.classList.contains('fechando')){
+      m.classList.add('fechando');
+      setTimeout(function(){m.classList.remove('fechando');m.open=false;sync();if(foco)s.focus()},190);
+    }else{m.open=false;sync();if(foco)s.focus()}
+  }
+  function sync(){
+    var aberto=m.open,f=aberto&&folha();
+    s.setAttribute('aria-expanded',aberto?'true':'false');
+    H.classList.toggle('menu-aberto',f);
+    if(f){p.setAttribute('role','dialog');p.setAttribute('aria-modal','true');setTimeout(function(){x&&x.focus({preventScroll:true})},30)}
+    else{p.removeAttribute('role');p.removeAttribute('aria-modal');m.classList.remove('fechando')}
+  }
+  s.setAttribute('aria-expanded','false');
+  m.addEventListener('toggle',sync);
+  if(cel.addEventListener)cel.addEventListener('change',sync);
+  x&&x.addEventListener('click',function(){fechar(true)});
+  $$('a',p).forEach(function(a){a.addEventListener('click',function(){m.classList.remove('fechando');m.open=false;sync()})});
+  d.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))fechar(false)});
+  d.addEventListener('keydown',function(e){
+    if(!m.open)return;
+    if(e.key==='Escape'||e.key==='Esc'){e.preventDefault();fechar(true);return}
+    if(e.key==='Tab'&&folha()){
+      var fs=$$('a,button',p).filter(function(el){return el.offsetParent!==null});if(!fs.length)return;
+      var i=fs.indexOf(d.activeElement);
+      if(e.shiftKey&&(i<=0)){e.preventDefault();fs[fs.length-1].focus()}
+      else if(!e.shiftKey&&(i===-1||i===fs.length-1)){e.preventDefault();fs[0].focus()}
+    }
+  });
 })();
 
 /* ================= celular: listas que abrem ("ver tudo"); no computador ficam abertas ================= */
