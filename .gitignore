@@ -13,3 +13,8 @@
 /livreto/ESTADO.md
 /s/video/*.mp4
 /s/video/legendas.vtt
+/livreto/*.py
+/livreto/*.sh
+/livreto/__pycache__/
+/livreto/video/
+/livreto/CLAUDE.md

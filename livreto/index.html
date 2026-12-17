@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Livreto · Sistema da Escola: do portão ao boletim</title>
+<meta name="description" content="Livreto do Sistema da Escola: catraca com rosto ou digital, chamada pronta, média que sai sozinha, simulado e aviso à família. Implantação acompanhada pela nossa equipe.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#011F42">
+<link rel="canonical" href="https://sistemadaescola.corpfy.com/livreto/">
+<link rel="icon" type="image/png" sizes="32x32" href="../s/favicon/favicon-32.png">
+<link rel="apple-touch-icon" href="../s/favicon/apple-touch-icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sistema da Escola">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://sistemadaescola.corpfy.com/livreto/">
+<meta property="og:title" content="Livreto do Sistema da Escola">
+<meta property="og:description" content="Livreto do Sistema da Escola: catraca com rosto ou digital, chamada pronta, média que sai sozinha, simulado e aviso à família. Implantação acompanhada pela nossa equipe.">
+<meta property="og:image" content="https://sistemadaescola.corpfy.com/s/og.png">
+<meta property="og:image:alt" content="Sistema da Escola: a escola inteira, num sistema só.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../s/fontes.css">
+<style>
+:root{--mar:#011F42;--mar-2:#0B2D57;--azul:#1E4E8C;--ouro:#FFB000;--tinta:#0F1B2D;--tinta-2:#4A5668;
+  --nevoa:#F5F6F8;--linha:rgba(1,31,66,.12);--claro:#E8EDF4;--claro-2:#A9B8CC;--maxw:1120px;
+  --ease:cubic-bezier(.45,0,.55,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font-family:'Lato',system-ui,-apple-system,sans-serif;
+  font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.12;letter-spacing:-.01em;text-wrap:balance;color:var(--mar)}
+p{margin:0}ul,ol{margin:0;padding:0;list-style:none}
+a{color:var(--azul)}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:4px}
+.eyebrow{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--azul);margin-bottom:14px}
+.eyebrow::before{content:"";display:inline-block;width:28px;height:2px;background:var(--ouro);vertical-align:middle;margin-right:12px}
+.lead{font-size:20px;line-height:1.6;color:var(--tinta-2);margin-top:18px;max-width:62ch}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+
+.nav{position:sticky;top:0;z-index:50;height:64px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 clamp(20px,4vw,48px);background:rgba(1,31,66,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav .brand img{height:34px;width:auto}
+.nav-r{display:flex;align-items:center;gap:clamp(16px,2.6vw,30px);font-size:14px}
+.nav-links{display:inline-flex;gap:clamp(16px,2.2vw,28px)}
+.nav-r a{color:var(--claro);text-decoration:none}
+.nav-r a:hover{color:#fff}
+.nav-cta{border:1px solid rgba(255,255,255,.5);padding:8px 16px;border-radius:999px}
+@media(max-width:820px){.nav-links{display:none}}
+
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--mar);color:#fff;text-decoration:none;
+  padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;letter-spacing:.01em;transition:background .15s}
+.btn:hover{background:var(--azul)}
+.btn-claro{background:#fff;color:var(--mar)}
+.btn-claro:hover{background:var(--claro)}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+
+.hero{background:var(--mar);color:var(--claro);padding:clamp(72px,11vh,128px) 24px 0;overflow:hidden}
+.hero-in{max-width:var(--maxw);margin:0 auto}
+.hero .eyebrow{color:var(--ouro)}
+.hero h1{font-size:clamp(42px,4.6vw + 14px,84px);color:#fff;max-width:13ch;font-weight:700;letter-spacing:-.02em}
+.hero .sub{margin-top:26px;max-width:54ch;font-size:clamp(19px,1vw + 12px,22px);line-height:1.6;color:var(--claro-2)}
+.hero .faixa{margin-top:28px;font-size:14px;letter-spacing:.06em;color:#fff;border-top:1px solid rgba(255,176,0,.6);
+  display:inline-block;padding-top:14px}
+.hero-foto{margin:64px auto 0;max-width:var(--maxw)}
+.hero-foto img{width:100%;aspect-ratio:12/5;object-fit:cover;border-radius:4px 4px 0 0}
+@media(max-width:600px){.hero-foto img{aspect-ratio:4/3}}
+
+.credo{max-width:980px;margin:0 auto;padding:clamp(88px,11vw,150px) 24px;text-align:center}
+.credo h2{font-size:clamp(28px,2.6vw + 12px,46px);font-weight:400;line-height:1.3;color:var(--mar)}
+.credo .g{font-weight:700;box-shadow:inset 0 -.18em 0 rgba(255,176,0,.55)}
+
+.cap{padding:clamp(80px,10vw,136px) 0}
+.cap.nevoa{background:var(--nevoa)}
+.cap.escuro{background:var(--mar);color:var(--claro)}
+.cap.escuro h2,.cap.escuro h3{color:#fff}
+.cap.escuro .eyebrow{color:var(--ouro)}
+.cap.escuro .lead,.cap.escuro .it p{color:var(--claro-2)}
+.cap-in{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.cap-head{max-width:780px}
+.cap-head h2{font-size:clamp(32px,2.6vw + 14px,54px)}
+
+.its{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 56px;margin-top:56px}
+.it{padding:28px 0 30px;border-top:1px solid var(--linha);break-inside:avoid}
+.cap.escuro .it{border-color:rgba(255,255,255,.16)}
+.it h3{font-size:21px}
+.it p{margin-top:8px;color:var(--tinta-2);font-size:17px}
+.selo{display:inline-block;margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;border:1px solid currentColor}
+.selo-a{background:var(--ouro);border-color:var(--ouro);color:var(--mar)}
+.selo-b{color:var(--azul)}
+.selo-c{color:#5B6676}
+.cap.escuro .selo-b{color:#9DC0F0}.cap.escuro .selo-c{color:var(--claro-2)}
+
+.mrow{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;margin-top:64px}
+.mrow.flip .m-media{order:2}
+@media(max-width:880px){.mrow{grid-template-columns:1fr;gap:28px}.mrow.flip .m-media{order:0}}
+.m-copy h3{font-size:clamp(24px,1.2vw + 16px,32px)}
+.m-copy p{margin-top:14px;color:var(--tinta-2);font-size:18px}
+.foto img{width:100%;border-radius:4px;aspect-ratio:4/3;object-fit:cover}
+.foto.alta img{aspect-ratio:4/5}
+.tela{margin:0}
+.tela img{width:100%;border-radius:10px;box-shadow:0 30px 70px rgba(1,31,66,.18);border:1px solid var(--linha)}
+.tela.celular img{max-width:300px;margin:0 auto;border-radius:28px;border:8px solid var(--mar)}
+.tela figcaption{margin-top:12px;font-size:12.5px;color:var(--tinta-2);text-align:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+
+/* o mesmo dia */
+.dia{margin-top:56px;border-top:2px solid var(--mar)}
+.dia-l{display:grid;grid-template-columns:150px 1fr 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--linha);break-inside:avoid}
+.dia-h{font-weight:700;color:var(--mar);font-size:17px}
+.dia-a{color:var(--tinta-2);font-size:16.5px}
+.dia-b{color:var(--tinta);font-size:16.5px}
+.dia-cab{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);border-bottom:1px solid var(--linha)}
+.dia-cab span{padding:14px 0}
+.dia .selo{margin-top:10px}
+@media(max-width:760px){.dia-l{grid-template-columns:1fr;gap:8px}.dia-cab{display:none}
+  .dia-a::before{content:"Hoje · ";font-weight:700}.dia-b::before{content:"Com o Sistema da Escola · ";font-weight:700;color:var(--mar)}}
+
+/* pessoas, troca, fases */
+.grade4{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:56px}
+@media(max-width:900px){.grade4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grade4{grid-template-columns:1fr}}
+.pessoa{border-top:2px solid var(--ouro);padding-top:20px;break-inside:avoid}
+.pessoa h3{font-size:20px}.pessoa p{margin-top:8px;color:var(--tinta-2);font-size:16.5px}
+.fases{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;counter-reset:f}
+@media(max-width:820px){.fases{grid-template-columns:1fr}}
+.fase{padding:24px 24px 24px 0;border-top:1px solid var(--linha);break-inside:avoid;counter-increment:f}
+.fase b{display:block;color:var(--mar);font-size:18px}
+.fase b::before{content:counter(f) ". ";color:var(--azul)}
+.fase p{margin-top:6px;color:var(--tinta-2);font-size:16px}
+.nota{margin-top:20px;font-size:14px;color:var(--tinta-2)}
+
+/* privacidade */
+.lista2{columns:2;column-gap:56px;margin-top:48px}
+@media(max-width:760px){.lista2{columns:1}}
+.lista2 li{break-inside:avoid;padding:14px 0 14px 30px;border-top:1px solid rgba(255,255,255,.16);position:relative;color:var(--claro)}
+.lista2 li::before{content:"";position:absolute;left:0;top:23px;width:14px;height:2px;background:var(--ouro)}
+.frase{margin-top:48px;font-size:clamp(22px,1.4vw + 14px,30px);color:#fff;max-width:30ch;line-height:1.35}
+
+/* frentes */
+.frentes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 56px;margin-top:56px}
+.fr{padding:28px 0;border-top:1px solid var(--linha);break-inside:avoid}
+.fr h3{font-size:20px}.fr .dor{margin-top:8px;font-size:15.5px;color:var(--tinta-2);font-style:italic}
+.fr .alivio{margin-top:6px;font-size:16.5px}
+
+/* oferta */
+.oferta{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:56px}
+@media(max-width:820px){.oferta{grid-template-columns:1fr;gap:36px}}
+.oferta h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro)}
+.oferta ul,.oferta ol{margin-top:18px}
+.oferta li{padding:12px 0;border-top:1px solid rgba(255,255,255,.16);color:var(--claro);break-inside:avoid}
+.oferta ol{counter-reset:p}.oferta ol li{counter-increment:p}
+.oferta ol li::before{content:counter(p) " · ";color:var(--ouro);font-weight:700}
+.sob{margin-top:28px;font-size:14px;color:var(--claro-2)}
+
+/* faq */
+.faq{margin-top:48px;max-width:860px}
+.faq details{border-top:1px solid var(--linha);padding:22px 0;break-inside:avoid}
+.faq summary{cursor:pointer;font-weight:700;font-size:19px;color:var(--mar);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--azul);font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:10px;color:var(--tinta-2)}
+
+/* vídeo */
+.lvvideo{background:var(--mar);padding:0 24px clamp(72px,9vw,120px)}
+.lvv-in{max-width:var(--maxw);margin:0 auto}
+.lvv-cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;padding-top:clamp(64px,8vw,104px);margin-bottom:28px}
+.lvv-cab h2{color:#fff;font-size:clamp(28px,2vw + 14px,42px)}
+.lvv-cab p{color:var(--claro-2);max-width:46ch;font-size:17px}
+.lvv-cab .eyebrow{color:var(--ouro)}
+.lvvideo video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
+.lvvideo video.lvv-v{aspect-ratio:9/16;max-width:420px;margin:0 auto;display:none}
+@media(max-width:600px){.lvvideo video.lvv-h{display:none}.lvvideo video.lvv-v{display:block}}
+.lvv-falta{display:none;aspect-ratio:16/9;border-radius:6px;border:1px solid rgba(255,255,255,.2);
+  align-items:center;justify-content:center;color:var(--claro-2);font-size:18px;letter-spacing:.06em}
+.lvvideo.sem-video video{display:none!important}.lvvideo.sem-video .lvv-falta{display:flex}
+.lvv-print{display:none}
+
+/* cta, download, rodapé */
+.cta{background:var(--mar);color:var(--claro);text-align:center;padding:clamp(96px,12vw,160px) 24px;border-top:1px solid rgba(255,255,255,.1)}
+.cta h2{color:#fff;font-size:clamp(32px,3vw + 12px,56px);max-width:18ch;margin:0 auto}
+.cta p{margin:22px auto 0;max-width:54ch;color:var(--claro-2);font-size:19px}
+.cta .btns{justify-content:center}
+.cta .contato-print{display:none}
+.dl{text-align:center;padding:clamp(64px,8vw,96px) 24px;background:var(--nevoa)}
+.dl h2{font-size:28px}.dl p{margin-top:10px;color:var(--tinta-2)}.dl .btns{justify-content:center}
+.foot{padding:36px 24px;background:#000F22;color:var(--claro-2);font-size:13px}
+.foot-in{max-width:var(--maxw);margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:var(--claro)}
+.foot .legal{flex-basis:100%;color:#8C9BB0}
+
+.rev{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rev.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media print{
+  .dia-l{padding:14px 0;gap:24px}  /* sem isto as 2 últimas horas do "mesmo dia" sobravam numa página quase vazia */
+  /* TRAVA 1: sem isto o PDF sai EM BRANCO (o reveal nunca dispara sem rolar) */
+  .rev{opacity:1!important;transform:none!important}
+  /* TRAVA 2: sem isto o marinho, o hero e o CTA saem sem cor */
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  /* TRAVA 3: só nas unidades atômicas — nunca por capítulo (gera página quase vazia) */
+  .it,.fr,.pessoa,.fase,.dia-l,.faq details,.lista2 li,.oferta li,.mrow,.tela,.foto{break-inside:avoid}
+  .nav,.dl,.btns,.skip{display:none!important}
+  .lvvideo video,.lvv-falta{display:none!important}
+  .lvv-print{display:block!important;color:var(--claro-2);font-size:12pt;text-decoration:none}
+  .lvv-print img{width:100%;max-width:150mm;margin:0 auto 8px;border-radius:4px}
+  .lvvideo{padding-bottom:28px;break-inside:avoid}
+  .cta .contato-print{display:block!important;color:#fff;font-weight:700;margin-top:16px}
+  .cta{padding:48px 24px;break-inside:avoid}
+  .hero{padding-top:40px}.hero-foto{margin-top:28px}.hero-foto img{aspect-ratio:auto;height:80mm}
+  .cap{padding:30px 0}.credo{padding:40px 24px}
+  .eyebrow,.cap-head{break-after:avoid}
+  /* título órfão no pé da página (medido na 1ª versão: 6 capítulos): cabeçalho + 1º bloco são uma unidade */
+  .abre{break-inside:avoid}
+  .faq details{display:block}.faq details>p{display:block}
+  .tela.celular img{max-width:58mm}
+  .foto img{max-height:95mm}
+  body{font-size:11pt}
+  a{text-decoration:none}
+  /* TRAVA 4: sem isto o Chrome imprime em Letter */
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<nav class="nav" aria-label="Livreto">
+  <a class="brand" href="../"><img class="" src="../s/img/logo-negativa.svg" alt="Sistema da Escola" decoding="async"></a>
+  <span class="nav-r"><span class="nav-links">
+    <a href="#portao">Portão</a><a href="#notas">Notas</a><a href="#dado">Dado da criança</a><a href="#troca">A troca</a><a href="#oferta">Implantação</a></span>
+  <a class="nav-cta" href="https://wa.me/556293043053?text=Ol%C3%A1.%20Vim%20pelo%20livreto%20do%20Sistema%20da%20Escola%20e%20quero%20conversar." rel="noopener">Conversar</a></span>
+</nav>
+<header class="hero" id="conteudo">
+  <div class="hero-in">
+    <span class="eyebrow">Livreto · Sistema da Escola</span>
+    <h1>A escola inteira, num sistema só.</h1>
+    <p class="sub">Do portão ao boletim. A entrada do aluno, a chamada, as notas, o simulado e o aviso à família no mesmo lugar, com a calma que a direção de um colégio exige.</p>
+    <div class="btns"><a class="btn btn-claro" href="https://wa.me/556293043053?text=Ol%C3%A1.%20Vim%20pelo%20livreto%20do%20Sistema%20da%20Escola%20e%20quero%20conhecer%20o%20Sistema%20da%20Escola." rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><span>Conversar pelo WhatsApp</span></a></div>
+    <p class="faixa">Implantação acompanhada pela nossa equipe</p>
+  </div>
+  <div class="hero-foto rev"><img class="" src="../s/img/fotos/portao-manha.jpg" alt="Entrada de um colégio pela manhã, com alunos chegando acompanhados das famílias." decoding="async"></div>
+</header>
+<section class="credo rev"><h2>Para a família, a tranquilidade de saber. Para a direção, o colégio inteiro à vista. Para a secretaria, <span class="g">o fim do retrabalho</span>.</h2></section>
+
+<section class="cap " id="dia" aria-labelledby="h-dia">
+  <div class="cap-in">
+    <div class=""><div class="cap-head rev"><span class="eyebrow">O mesmo dia</span><h2 id="h-dia">Você conhece essa manhã.</h2>
+      <p class="lead">Não é falta de cuidado. É ferramenta que não conversa entre si. Veja o mesmo dia com o Sistema da Escola.</p></div>
+    <div class="dia rev"><div class="dia-l dia-cab"><span>Hora</span><span>Hoje</span><span>Com o Sistema da Escola</span></div><div class="dia-l"><span class="dia-h">07:00</span><p class="dia-a">O telefone da secretaria toca: “meu filho já chegou?”. Alguém larga o que fazia para conferir.</p><p class="dia-b">A família recebe pelo WhatsApp: “entrou às 7h02”. Só o nome e a hora.<br></p></div><div class="dia-l"><span class="dia-h">07:15</span><p class="dia-a">A chamada é feita no papel e passada a limpo numa planilha depois.</p><p class="dia-b">A chamada chega montada pela entrada. O professor só confere.<br></p></div><div class="dia-l"><span class="dia-h">10:00</span><p class="dia-a">Alguém pergunta quantos alunos estão no colégio. Ninguém sabe de cabeça.</p><p class="dia-b">O painel mostra quem passou pela catraca, quem não veio e quem se atrasou.<br></p></div><div class="dia-l"><span class="dia-h">12:20</span><p class="dia-a">Fila na saída dos pequenos, e a dúvida de quem pode buscar cada criança.</p><p class="dia-b">A secretaria libera a saída vendo, na tela, quem pode buscar, com a foto do cadastro.<br></p></div><div class="dia-l"><span class="dia-h">Fim do bimestre</span><p class="dia-a">As notas ficam num computador só, e a média sai na calculadora.</p><p class="dia-b">O professor lança de onde estiver, e a conta sai sozinha, do jeito do colégio.<br></p></div><div class="dia-l"><span class="dia-h">Dia de simulado</span><p class="dia-a">Uma leitora óptica antiga e o gabarito conferido à mão.</p><p class="dia-b">O cartão sai impresso com o nome do aluno e é corrigido pela foto do celular.<br></p></div></div></div>
+    <p class="nota">Exemplo de um dia comum. Horários ilustrativos.</p>
+  </div>
+</section>
+<section class="cap nevoa" id="portao" aria-labelledby="h-portao">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Portão e chamada</span><h2 id="h-portao">Quem entrou, quem não veio, quem se atrasou. Na tela, agora.</h2>
+      <p class="lead">O aluno passa na catraca com o rosto ou com a digital. A passagem aparece no painel com nome, turma e hora, e a chamada da turma se monta sozinha.</p></div>
+    <div class="mrow rev"><div class="m-media"><figure class="tela"><img class="" src="../s/img/telas/erp-painel-ao-vivo.jpg" alt="Tela de exemplo do painel ao vivo, com quantos alunos estão no colégio e as últimas passagens." loading="lazy" decoding="async"><figcaption>Exemplo ilustrativo · Colégio Exemplo · nomes fictícios</figcaption></figure></div><div class="m-copy"><h3>O colégio inteiro à vista.</h3><p>A direção sabe quem está no colégio sem ligar para ninguém. O painel conta pela última passagem de cada aluno, e a equipe confere e corrige o que o leitor não viu. O colégio escolhe as séries e os horários.</p></div></div></div>
+    <div class="mrow flip rev"><div class="m-media"><figure class="tela celular"><img class="" src="../s/img/telas/app-professor-chamada.jpg" alt="Tela de exemplo da chamada no celular do professor, já montada pela entrada." loading="lazy" decoding="async"><figcaption>Exemplo ilustrativo · Colégio Exemplo · nomes fictícios</figcaption></figure></div><div class="m-copy"><h3>A chamada pronta para conferir.</h3><p>Às sete, a chamada já está montada pela entrada. O professor só confere: marca quem o leitor não viu ou justifica uma falta, e tudo fica registrado.</p></div></div><div class="its rev"><article class="it"><h3>A catraca abre de verdade</h3><p>O aluno passa com o rosto ou com a digital. Não é só um registro de presença: o portão libera a passagem.</p></article><article class="it"><h3>Quem está no colégio agora</h3><p>O painel mostra quantos estão dentro, por turma, e as últimas passagens com nome, turma e hora.</p></article><article class="it"><h3>A chamada pronta às sete</h3><p>A chamada da turma se monta pela entrada. O professor só confere e corrige o que o leitor não viu.</p></article><article class="it"><h3>Correção com registro</h3><p>Toda correção guarda quem corrigiu, quando e o que estava antes. Atraso conta pela regra do colégio.</p></article><article class="it"><h3>A secretaria libera</h3><p>Quem o leitor não reconheceu é liberado pela secretaria, no computador ou no celular, inclusive por turma.</p></article><article class="it"><h3>Também na TV da secretaria</h3><p>O mesmo painel em modo TV, para a recepção acompanhar a manhã sem abrir o computador.</p></article></div>
+  </div>
+</section>
+<section class="cap " id="familia" aria-labelledby="h-familia">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">A família fica sabendo</span><h2 id="h-familia">O aluno passou. A família já sabe.</h2>
+      <p class="lead">Na entrada e na saída, os responsáveis recebem uma mensagem curta com o nome e a hora. É a tranquilidade que a família espera de um colégio que cuida.</p></div>
+    <div class="mrow rev"><div class="m-media"><figure class="foto alta"><img class="" src="../s/img/fotos/familia-celular.jpg" alt="Mãe lendo no celular a mensagem do colégio." loading="lazy" decoding="async"></figure></div><div class="m-copy"><h3>“Colégio Exemplo: Ana entrou às 07:02.”</h3><p>O aviso começa pelo WhatsApp, depois que a escola confere as primeiras semanas de passagens contra a chamada. Com o app do colégio, vira notificação no celular.</p></div></div></div>
+    <div class="its rev"><article class="it"><h3>Nome e hora, sem foto</h3><p>A mensagem leva só o nome e a hora, para não expor nenhuma outra criança.</p></article><article class="it"><h3>Aos dois responsáveis</h3><p>Vai aos responsáveis indicados na ficha e nunca a quem o colégio marcou como restrito.</p></article><article class="it"><h3>Começa pelo WhatsApp</h3><p>Com o app do colégio, o aviso vira notificação no celular, e o WhatsApp fica de reserva.</p></article><article class="it"><h3>Nada sai por engano</h3><p>O aviso não sai em dia sem aula nem com o leitor fora do ar.</p></article></div>
+  </div>
+</section>
+<section class="cap nevoa" id="pequenos" aria-labelledby="h-pequenos">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Os pequenos</span><h2 id="h-pequenos">A entrada e a saída dos pequenos, com cuidado.</h2>
+      <p class="lead">Na Educação Infantil, a criança não precisa de rosto nem de digital. Na saída, quem decide é a equipe, vendo na tela quem pode buscar cada criança.</p></div>
+    <div class="duo rev"><figure class="tela celular"><img class="" src="../s/img/telas/app-infantil-entrada-da-turma.jpg" alt="Tela de exemplo: a professora registra a entrada da turma do Infantil de uma vez." loading="lazy" decoding="async"><figcaption>Exemplo ilustrativo · Colégio Exemplo · nomes fictícios</figcaption></figure><figure class="tela celular"><img class="" src="../s/img/telas/app-secretaria-saida.jpg" alt="Tela de exemplo: a secretaria vê quem pode buscar cada criança na saída." loading="lazy" decoding="async"><figcaption>Exemplo ilustrativo · Colégio Exemplo · nomes fictícios</figcaption></figure></div></div>
+    <div class="its rev"><article class="it"><h3>A entrada da turma de uma vez</h3><p>Na Educação Infantil, a criança não precisa de rosto nem de digital: a professora registra a entrada da turma.</p></article><article class="it"><h3>Quem pode buscar, na tela</h3><p>Na saída dos pequenos, quem libera é a secretaria, vendo quem pode buscar, com a foto do cadastro. Quando o responsável é restrito, a tela avisa, e a decisão fica com a equipe.</p></article><article class="it"><h3>Os maiores, só com autorização</h3><p>Os alunos maiores saem sozinhos apenas se os pais autorizaram, e só no horário de saída da turma.</p></article><article class="it"><h3>Relatório de desenvolvimento</h3><p>Por semestre, sem nota e sem foto. A professora escreve, a secretaria confere e publica, e a família dá o ciente.</p></article></div>
+  </div>
+</section>
+<section class="cap " id="notas" aria-labelledby="h-notas">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Notas e boletim</span><h2 id="h-notas">Chega de fazer média à mão.</h2>
+      <p class="lead">A média sai sozinha, do jeito do colégio. O professor lança de onde estiver; a secretaria confere e publica.</p></div>
+    <div class="mrow rev"><div class="m-media"><figure class="tela"><img class="" src="../s/img/telas/erp-notas-com-a-conta.jpg" alt="Tela de exemplo de lançamento de notas com a conta da média por extenso." loading="lazy" decoding="async"><figcaption>Exemplo ilustrativo · Colégio Exemplo · nomes fictícios</figcaption></figure></div><div class="m-copy"><h3>A conta por extenso, na tela.</h3><p>No exemplo, média do bimestre 6,6 e recuperação 8,0 dão média final 7,3, numa regra em que a recuperação faz média com a nota do bimestre. Cada colégio configura a sua conta.</p></div></div></div>
+    <div class="its rev"><article class="it"><h3>A conta do colégio, configurada uma vez</h3><p>Média mínima, recuperação, arredondamento e período: bimestre, trimestre ou semestre. Vale para todas as turmas.</p></article><article class="it"><h3>O professor lança de onde estiver</h3><p>A nota entra como rascunho. A família só vê depois que a secretaria publica.</p></article><article class="it"><h3>Lista de recuperação pronta</h3><p>A tela mostra quem ficou abaixo da média e quanto precisa tirar na recuperação.</p></article><article class="it"><h3>Sem digitar duas vezes</h3><p>Notas por planilha que o próprio sistema gera, já com o nome de cada aluno. Foto do diário antigo lida pelo sistema e conferida pela secretaria: nada é publicado sem ela.</p></article><article class="it"><h3>Boletim no modelo do colégio</h3><p>Pronto para imprimir.</p></article><article class="it"><h3>Boletim no celular da família</h3><p>Publicado pela secretaria, no app do colégio.</p></article></div>
+  </div>
+</section>
+<section class="cap nevoa" id="simulado" aria-labelledby="h-simulado">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Simulado</span><h2 id="h-simulado">Aposente a leitora óptica.</h2>
+      <p class="lead">O simulado corrigido pela foto do celular, sem máquina especial e sem chute: o que ficou em dúvida, alguém do colégio decide.</p></div>
+    <div class="mrow flip rev"><div class="m-media"><figure class="tela"><img class="" src="../s/img/telas/erp-simulado-resultado.jpg" alt="Tela de exemplo do resultado do simulado por turma, com as questões mais erradas." loading="lazy" decoding="async"><figcaption>Exemplo ilustrativo · Colégio Exemplo · nomes fictícios</figcaption></figure></div><div class="m-copy"><h3>O resultado por turma, pronto.</h3><p>Por turma, por disciplina e com as questões mais erradas. Visível só para a direção e a coordenação.</p></div></div></div>
+    <div class="its rev"><article class="it"><h3>Cartão com o nome do aluno</h3><p>O sistema imprime o cartão-resposta de cada aluno, com nome, turma e código.</p></article><article class="it"><h3>Foto do celular ou scanner comum</h3><p>Sem máquina especial. O gabarito aceita questão anulada e duas corretas.</p></article><article class="it"><h3>Dúvida vai para conferência</h3><p>Duas marcas ou rasura não viram nota: a questão vai para “Confira”, e alguém do colégio decide.</p></article><article class="it"><h3>Resultado por turma e disciplina</h3><p>Com as questões mais erradas. O simulado fica com o colégio: a família não vê.</p></article></div>
+  </div>
+</section>
+<section class="cap " id="rotina" aria-labelledby="h-rotina">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">O resto da rotina</span><h2 id="h-rotina">Gestão escolar completa, do portão ao boletim.</h2>
+      <p class="lead">Cada frente resolve uma dor que a secretaria já conhece. O colégio começa por uma, e as outras chegam na ordem combinada.</p></div>
+    <div class="frentes rev"><article class="fr"><h3>App do colégio</h3><p class="dor">Cada um num grupo de WhatsApp diferente.</p><p class="alivio">Um app para secretaria, direção, professor e família. A família entra com um código no celular, sem senha.</p></article><article class="fr"><h3>Reunião online</h3><p class="dor">O link perdido no grupo.</p><p class="alivio">Convite por turma ou por família, “Vou” ou “Não vou” e lista de presença. Os pais entram pelo celular, sem instalar nada. Não é gravada.</p></article><article class="fr"><h3>Secretaria</h3><p class="dor">O horário de prova copiado do Word.</p><p class="alivio">Carômetro da turma para a equipe e calendário de provas por turma, em PDF.</p></article><article class="fr"><h3>Ponto da equipe</h3><p class="dor">A folha de ponto no papel.</p><p class="alivio">Ponto eletrônico da equipe no mesmo sistema, cuidado pela direção. Cada um vê só o seu.</p></article></div></div>
+    <div class="mrow rev"><div class="m-media"><figure class="foto"><img class="" src="../s/img/fotos/sala-professora.jpg" alt="Professora em sala de aula com a turma." loading="lazy" decoding="async"></figure></div><div class="m-copy"><h3>Em português, espanhol e inglês.</h3><p>No computador e no celular, sem instalar nada na secretaria. Um cadastro por aluno, um acesso por pessoa, e cada um vê só o que é seu.</p></div></div>
+  </div>
+</section>
+<section class="cap escuro" id="dado" aria-labelledby="h-dado">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">O dado da criança</span><h2 id="h-dado">O rosto do aluno só entra com autorização. E sai quando ele sai.</h2>
+      <p class="lead">Cuidar do dado da criança é a primeira coisa que a família pergunta. Aqui as regras estão no próprio sistema, não só no contrato. A família assina uma ficha com uma caixa para cada uso: rosto na catraca, sai sozinho, quem busca e quem recebe o aviso.</p></div>
+    <ul class="lista2 rev"><li>Uma autorização por finalidade, com a versão do texto guardada.</li><li>Sem ficha assinada, o rosto não vai para o leitor.</li><li>Saiu do colégio, o rosto é apagado.</li><li>A Educação Infantil pode ficar sem rosto.</li><li>Cartão e QR começam desligados: podem ser emprestados, e a família receberia o aviso errado.</li><li>O aviso à família não leva foto.</li><li>Cada perfil vê só o que é seu: o professor, as turmas dele; a família, o filho dela.</li><li>A situação financeira fica só com a tesouraria e a direção. O sistema nunca bloqueia aluno por mensalidade atrasada.</li></ul></div>
+    <p class="frase rev">Seriedade não é aviso de medo. É regra escrita, que o sistema cumpre todo dia.</p>
+  </div>
+</section>
+<section class="cap " id="troca" aria-labelledby="h-troca">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">A troca</span><h2 id="h-troca">Trocar de sistema sem parar o colégio.</h2>
+      <p class="lead">O receio de mudar é justo. Por isso a troca é feita com o colégio funcionando, uma frente de cada vez. Nenhum dia sem sistema.</p></div>
+    <div class="its rev"><article class="it"><h3>Ninguém digita aluno por aluno</h3><p>A lista vem do PDF do sistema atual, colada na tela, de um Excel ou de uma planilha-modelo. Só o necessário: nome, turma, matrícula e nascimento.</p></article><article class="it"><h3>O que o sistema lê, a secretaria confere</h3><p>Cada linha aparece como “Entendi”, “Confira” ou “Não achei”. Nada entra sem ela.</p></article><article class="it"><h3>A ficha de papel vira cadastro</h3><p>A autorização de cada família entra no sistema, item por item.</p></article><article class="it"><h3>O sistema antigo fica de reserva</h3><p>Nada do que a escola precisa se perde: o sistema antigo fica de reserva até o primeiro boletim sair do novo.</p></article><article class="it"><h3>Treino curto, por função</h3><p>Para a secretaria, o professor e quem fica no portão, numa escola de exemplo.</p></article><article class="it"><h3>Acompanhamento de perto</h3><p>Nos primeiros dias de aula, alguém da nossa equipe acompanha a entrada e a saída com vocês.</p></article></div></div>
+    <div class="cap-head rev" style="margin-top:72px"><span class="eyebrow">A ordem é combinada com o colégio</span><h2 style="font-size:30px">Um exemplo de implantação.</h2></div><div class="fases rev"><div class="fase"><b>Antes das aulas</b><p>Alunos e turmas trazidos, fichas recolhidas, catraca instalada e equipe treinada.</p></div><div class="fase"><b>Início das aulas</b><p>Portão, painel e chamada.</p></div><div class="fase"><b>Primeiro semestre</b><p>Aviso à família, app do colégio, notas e boletim, simulado, reunião online e relatório do Infantil.</p></div><div class="fase"><b>Depois</b><p>As outras frentes, na ordem combinada com a direção.</p></div></div><p class="nota">Cada etapa só começa quando a anterior está funcionando.</p>
+  </div>
+</section>
+<section class="cap nevoa" id="pessoas" aria-labelledby="h-pessoas">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Cada um com o seu ganho</span><h2 id="h-pessoas">O mesmo sistema, quatro tranquilidades.</h2>
+      </div>
+    <div class="grade4 rev"><div class="pessoa"><h3>Direção</h3><p>Sabe quem está no colégio agora, sem ligar para ninguém, e vê o mês inteiro sem pedir planilha.</p></div><div class="pessoa"><h3>Secretaria</h3><p>Deixa de passar chamada a limpo e de fazer média na calculadora. O telefone das sete descansa.</p></div><div class="pessoa"><h3>Professor</h3><p>Recebe a chamada pronta e só confere. Lança a nota de onde estiver.</p></div><div class="pessoa"><h3>Família</h3><p>Fica sabendo da entrada e da saída do filho e entra no app com um código no celular, sem senha.</p></div></div></div>
+    <div class="mrow flip rev"><div class="m-media"><figure class="foto alta"><img class="" src="../s/img/fotos/saida-avo.jpg" alt="Avó buscando o neto na saída do colégio." loading="lazy" decoding="async"></figure></div><div class="m-copy"><h3>A família sente a diferença no portão.</h3><p>Quem busca a criança é quem a família autorizou, e a equipe vê isso na tela antes de liberar. É a experiência que a família associa à reputação do colégio.</p></div></div>
+  </div>
+</section>
+<section class="cap " id="limites" aria-labelledby="h-limites">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Com franqueza</span><h2 id="h-limites">O que o Sistema da Escola não faz.</h2>
+      <p class="lead">Um livreto que só lista virtude não ajuda ninguém a decidir. Isto é o que ele <b>não</b> faz, para não haver surpresa depois.</p></div>
+    <div class="its rev"><article class="it"><h3>Não funciona sem internet</h3><p>O sistema precisa de internet. Se o leitor parar, a secretaria libera pela lista na tela, a chamada do dia fica pendente e nenhum aviso errado sai para a família.</p></article><article class="it"><h3>Não promete contagem exata</h3><p>O painel conta pela última passagem de cada aluno, e a equipe confere e corrige o que o leitor não viu. Não é ferramenta de evacuação.</p></article><article class="it"><h3>Não manda foto à família</h3><p>O aviso leva o nome e a hora. Nenhuma imagem de criança sai do colégio por ele.</p></article><article class="it"><h3>Não usa cartão como padrão</h3><p>Cartão e QR só como exceção, para um aluno específico, com o motivo registrado.</p></article><article class="it"><h3>Não reconhece pais nem visitantes</h3><p>O rosto na catraca é só o do aluno, e só com a ficha assinada.</p></article><article class="it"><h3>Não bloqueia aluno por mensalidade</h3><p>Nem na catraca, nem no boletim, nem na chamada.</p></article><article class="it"><h3>Não dá nota no Infantil</h3><p>O Infantil tem relatório de desenvolvimento, sem nota e sem conceito.</p></article><article class="it"><h3>Não escreve a prova</h3><p>O texto da prova continua no editor que o colégio já usa.</p></article></div></div>
+    
+  </div>
+</section>
+<section class="cap escuro" id="oferta" aria-labelledby="h-oferta">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Implantação</span><h2 id="h-oferta">Implantação acompanhada, do primeiro dia ao primeiro boletim.</h2>
+      <p class="lead">Cada colégio tem alguém da nossa equipe junto na virada. A implantação começa antes das aulas, pelo portão e pela chamada, e as outras frentes entram na ordem que a direção combinar.</p></div>
+    <div class="oferta rev"><div><h3>O que o colégio recebe</h3><ul><li>Os alunos trazidos com a secretaria, sem digitar um por um.</li><li>Catraca instalada e treino por função antes das aulas.</li><li>Acompanhamento da entrada e da saída nos primeiros dias.</li><li>A ordem das frentes combinada com o colégio.</li><li>O sistema antigo de reserva até o primeiro boletim sair do novo.</li></ul></div><div><h3>Depois da primeira mensagem</h3><ol><li>Você conta como é o colégio hoje: alunos, portões e onde ficam as notas.</li><li>Mostramos o sistema com a rotina de vocês e apresentamos a proposta.</li><li>Se fizer sentido, combinamos a ordem e a data da implantação.</li></ol></div></div></div>
+    <div class="btns rev"><a class="btn btn-claro" href="https://wa.me/556293043053?text=Ol%C3%A1.%20Vim%20pelo%20livreto%20do%20Sistema%20da%20Escola%20e%20quero%20conversar%20sobre%20a%20implanta%C3%A7%C3%A3o%20no%20nosso%20col%C3%A9gio." rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><span>Conversar com a equipe</span></a></div><p class="sob">Proposta sob consulta, conforme o tamanho do colégio e as frentes escolhidas.</p>
+  </div>
+</section>
+<section class="cap " id="perguntas" aria-labelledby="h-perguntas">
+  <div class="cap-in">
+    <div class="abre"><div class="cap-head rev"><span class="eyebrow">Perguntas</span><h2 id="h-perguntas">O que a direção costuma perguntar antes de decidir.</h2>
+      </div>
+    <div class="faq rev"><details><summary>Quanto custa?</summary><p>Sob consulta. Depende do tamanho do colégio, dos portões e das frentes que vocês vão usar.</p></details><details><summary>E os dados que estão no sistema antigo?</summary><p>Vêm junto, sem digitar aluno por aluno: a lista sai do PDF do sistema atual, de um Excel ou de uma planilha-modelo, e a secretaria confere cada linha antes de entrar.</p></details><details><summary>Preciso trocar a catraca que já tenho?</summary><p>Depende do modelo. A digital, por exemplo, só funciona em leitor com sensor. Conte qual equipamento vocês têm, e conferimos antes de qualquer decisão.</p></details><details><summary>E se a família não autorizar o rosto?</summary><p>O rosto não vai para a catraca. O aluno entra pela digital, onde o leitor tiver sensor, ou é liberado pela secretaria.</p></details><details><summary>O professor vai ter que aprender um sistema novo?</summary><p>Ele recebe a chamada pronta e só confere. O treino é curto, por função, numa escola de exemplo.</p></details></div></div>
+    
+  </div>
+</section>
+<section class="cta" aria-labelledby="h-cta">
+  <h2 id="h-cta" class="rev">Veja o seu colégio rodando antes de decidir.</h2>
+  <p class="rev">Conte como é a rotina hoje. Mostramos como o dia de vocês fica no Sistema da Escola, numa conversa com uma pessoa, pelo WhatsApp.</p>
+  <div class="btns rev"><a class="btn btn-claro" href="https://wa.me/556293043053?text=Ol%C3%A1.%20Vim%20pelo%20livreto%20do%20Sistema%20da%20Escola%20e%20quero%20ver%20o%20meu%20col%C3%A9gio%20no%20sistema." rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><span>Falar no WhatsApp · (62) 9304-3053</span></a></div>
+  <p class="contato-print">WhatsApp (62) 9304-3053 · sistemadaescola.corpfy.com</p>
+</section>
+<section class="dl">
+  <h2>Leve o livreto com você.</h2>
+  <p>O PDF para apresentar à mantenedora ou mandar por e-mail.</p>
+  <div class="btns"><a class="btn" href="livreto.pdf" download="livreto-sistema-da-escola.pdf">Baixar o livreto (PDF)</a></div>
+</section>
+<footer class="foot"><div class="foot-in"><span>Sistema da Escola · uma marca Corpfy · <a href="../privacidade.html">Privacidade</a> · <a href="../logar">Entrar</a></span><span>Livreto v17/12/2026 · 587481e</span><span class="legal">As telas deste livreto são exemplos ilustrativos, com escola e nomes fictícios.</span></div></footer>
+<script>
+(function(){
+  var rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(rm||!("IntersectionObserver" in window)){document.querySelectorAll(".rev").forEach(function(e){e.classList.add("vis")});}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target)}})},
+    {threshold:0,rootMargin:"0px 0px -10% 0px"});document.querySelectorAll(".rev").forEach(function(e){io.observe(e)});}
+  /* impressão pelo navegador: abre as respostas do FAQ */
+  addEventListener("beforeprint",function(){document.querySelectorAll(".faq details").forEach(function(d){d.open=true})});
+  /* vídeo: enquanto o arquivo não existe, a capa diz "Vídeo em produção" (nada de player quebrado) */
+  var box=document.querySelector(".lvvideo");
+  if(box){var src=box.getAttribute("data-teste");
+    var falta=function(){box.classList.add("sem-video")};
+    try{fetch(src,{method:"HEAD"}).then(function(r){if(!r.ok)falta()}).catch(falta)}catch(e){falta()}
+    var vs=box.querySelectorAll("video");
+    var poe=function(){vs.forEach(function(v){if(getComputedStyle(v).display!=="none"&&!v.poster&&v.dataset.poster)v.poster=v.dataset.poster})};
+    poe();addEventListener("resize",poe);}
+})();
+</script>
+</body>
+</html>
