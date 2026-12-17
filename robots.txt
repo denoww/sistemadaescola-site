@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /logar
+
+Sitemap: https://sistemadaescola.corpfy.com/sitemap.xml

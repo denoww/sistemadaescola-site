@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280"><title>Sem ficha assinada, o rosto não vai ao leitor</title>
+<ellipse cx="200" cy="250" rx="185" ry="16" fill="#E8EEF8"/>
+<circle cx="110" cy="130" r="100" fill="#E8EEF8"/>
+<g fill="none" stroke="#011F42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="50" y="50" width="130" height="180" rx="12" fill="#FFFFFF"/>
+<rect x="88" y="36" width="54" height="26" rx="8" fill="#FFFFFF"/>
+<rect x="70" y="80" width="56" height="64" rx="8" fill="#E8EEF8"/>
+<circle cx="98" cy="105" r="11"/><path d="M80 136a18 14 0 0 1 36 0"/>
+<path d="M138 90h26M138 108h18"/>
+<rect x="70" y="162" width="18" height="18" rx="4" fill="#FFB000"/><path d="M74.5 171.2l3.5 3.5 6-6.5" stroke="#011f42"/><path d="M98 171h66"/>
+<rect x="70" y="194" width="18" height="18" rx="4" fill="#FFB000"/><path d="M74.5 203.2l3.5 3.5 6-6.5" stroke="#011f42"/><path d="M98 203h48"/>
+</g>
+<g fill="none" stroke="#C9D6E6" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"><path d="M196 140h52"/></g>
+<path d="M240 130l12 10-12 10" fill="none" stroke="#011F42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#011F42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="270" y="60" width="86" height="120" rx="12" fill="#FFFFFF"/>
+<rect x="284" y="76" width="58" height="58" rx="8" fill="#E8EEF8"/>
+<path d="M290 88v-6h6M330 82h6v6M336 122v6h-6M296 128h-6v-6"/>
+<circle cx="313" cy="100" r="9"/><path d="M299 125a14 11 0 0 1 28 0"/>
+<path d="M290 152h46"/>
+<path d="M300 180v58M326 180v58"/>
+<rect x="262" y="236" width="102" height="10" rx="5" fill="#011F42"/>
+</g>
+<g stroke="#011F42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M313 22l26 9v19c0 16-11 27-26 33-15-6-26-17-26-33V31z" fill="#FFB000"/>
+<path d="M302 52l8 8 15-16" fill="none" stroke="#011f42"/>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+# Sistema da Escola
+
+> Sistema de gestão escolar da marca Corpfy para escolas e colégios particulares: "a escola inteira, num sistema só", do portão ao boletim, para a direção, a secretaria, os professores e as famílias. Implantação acompanhada pela nossa equipe, do equipamento do portão aos primeiros dias de aula.
+
+## Portão e chamada
+- Catraca com rosto ou digital. Cartão e QR começam desligados (podem ser emprestados); só por exceção, aluno por aluno, com motivo.
+- Painel ao vivo: quem passou pela catraca, quem não veio e quem se atrasou. Também pode ficar na TV da secretaria.
+- Chamada montada pela entrada; o professor confere. Na Educação Infantil, a professora registra a entrada da turma de uma vez.
+- A secretaria libera quem o leitor não reconheceu e a saída dos pequenos, vendo quem pode buscar.
+
+## Família, notas e simulado
+- Aviso de entrada e saída à família pelo WhatsApp: nome e hora, sem foto, aos responsáveis indicados, nunca ao restrito.
+- App da escola para secretaria, direção, professor e família (a família entra com um código, sem senha).
+- Notas e a conta do boletim pela regra da escola (média mínima, recuperação, arredondamento, período); a família só vê depois que a secretaria publica. Boletim no modelo do colégio.
+- Simulado: cartão impresso com nome e turma, corrigido pela foto do celular ou por scanner comum; dúvida vai para "Confira". A família não vê.
+- Reunião online, relatório de desenvolvimento do Infantil, carômetro e calendário de provas.
+
+## Outras frentes
+- Recados com "Estou ciente", declarações com código de verificação, pedidos pelo app, ocorrências, rematrícula, financeiro (boleto, PIX, baixa do pagamento, nota fiscal da mensalidade) e ponto eletrônico da equipe. A ordem em que cada frente entra é combinada com o colégio.
+
+## O que o sistema não faz
+- Não bloqueia aluno por mensalidade atrasada; a situação financeira fica só com a tesouraria e a direção.
+- Não funciona sem internet. Não manda foto no aviso. Não mostra quem está dentro da sala: mostra quem passou pela catraca.
+
+## Privacidade
+- Autorização da família por finalidade; sem ela, o rosto não vai para o leitor; saiu da escola, o rosto é apagado.
+- Cada perfil vê só o que é seu.
+
+## Contato
+- Site: https://sistemadaescola.corpfy.com/
+- WhatsApp: (62) 9304-3053 (https://wa.me/556293043053)
+- Preço sob consulta. Demonstração com a rotina do colégio, agendada pelo WhatsApp. Implantação acompanhada: alguém da equipe junto nos primeiros dias de aula; o sistema antigo fica de reserva até o primeiro boletim sair do novo.
