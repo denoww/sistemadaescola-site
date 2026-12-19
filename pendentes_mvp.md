@@ -1,15 +1,20 @@
-# Textos prontos que esperam o produto (fora do ar)
+# Textos do roadmap: o que já foi para o site (e o que espera)
 
-Este arquivo não é linkado pela página e não entra no `sitemap.xml`. Cada bloco só vai para o `index.html` (e, quando
-indicado, para o JSON-LD `FAQPage` e o `llms.txt`) **quando o recurso estiver funcionando**: o site descreve o que o
-sistema faz, nunca o que vai fazer. Regras do topo do `BRIEFING.md` valem para todos (sem data, sem "em breve", sem preço).
-Ao ligar um bloco, apague-o daqui no mesmo commit e rode `touch.js`/`iphone.js` nas 4 larguras, claro e escuro.
+Este arquivo não é linkado pela página e não entra no `sitemap.xml`.
+
+**Regra nova (BRIEFING.md, topo, 17/12 noite — "vendemos enquanto construímos"):** o que está no roadmap pode ir ao site
+**agora**, com a ressalva "na ordem combinada de implantação". Não se espera mais o recurso funcionar para publicar. Quando
+o recurso ficar pronto, basta **tirar a ressalva** do texto (como o R4 sempre previu). Regras do topo do `BRIEFING.md` valem
+para todos (sem data, sem "em breve", sem "Fase", sem preço).
+
+**19/12/2026 (branch `roadmap-19-12`):** os blocos R, F e M foram **publicados** no `index.html` (marcados ✅ abaixo), junto com
+o resto da seção B do insumo do redator. Ao tirar a ressalva de um item pronto, rode `touch.js`/`iphone.js` nas 4 larguras.
 
 ---
 
-## R — Recados com "Estou ciente" e "Lembrar quem falta"
+## R — Recados com "Estou ciente" e "Lembrar quem falta" — ✅ PUBLICADO 19/12 (R1, R2, R3; R4 espera o recurso)
 
-**Liga quando:** a aba Recados da tela Famílias estiver no ar, com o envio pelo WhatsApp e o botão "Estou ciente"
+**Tira a ressalva quando:** a aba Recados da tela Famílias estiver no ar, com o envio pelo WhatsApp e o botão "Estou ciente"
 aprovados.
 
 ### R1. `#pastas` › "Ver as outras frentes" › card Recados (substitui o `<p>` atual)
@@ -22,21 +27,21 @@ aprovados.
 <li><h3>Secretaria</h3><p>Para de passar chamada a limpo e de fazer média na calculadora. Manda o recado da turma e sabe quem leu, sem grupo de WhatsApp e sem bilhete na agenda.</p></li>
 ```
 
-### R3. `#perguntas` — pergunta nova (antes de "Dá para ver o sistema funcionando antes de decidir?"). Repetir palavra por palavra no JSON-LD `FAQPage`.
+### R3. `#perguntas` (corrigido 19/12: "Recado nunca fala de mensalidade" era inexato — "pagamento/pix" passam com confirmação, `P:128` c) — pergunta nova (antes de "Dá para ver o sistema funcionando antes de decidir?"). Repetir palavra por palavra no JSON-LD `FAQPage`.
 ```html
-<details><summary>Como a família fica sabendo dos recados?</summary><p>Pelo WhatsApp, com o nome do colégio e o botão “Estou ciente”. A secretaria vê quem confirmou e lembra só quem falta. Recado nunca fala de mensalidade: assunto financeiro fica só com quem cuida do financeiro.</p></details>
+<details><summary>Como a família fica sabendo dos recados?</summary><p>Pelo WhatsApp, com o nome do colégio e o botão “Estou ciente”. A secretaria vê quem confirmou e lembra só quem falta. Recado não é cobrança: assunto de mensalidade fica com quem cuida do financeiro.</p></details>
 ```
 ```json
-{"@type": "Question", "name": "Como a família fica sabendo dos recados?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo WhatsApp, com o nome do colégio e o botão “Estou ciente”. A secretaria vê quem confirmou e lembra só quem falta. Recado nunca fala de mensalidade: assunto financeiro fica só com quem cuida do financeiro."}}
+{"@type": "Question", "name": "Como a família fica sabendo dos recados?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo WhatsApp, com o nome do colégio e o botão “Estou ciente”. A secretaria vê quem confirmou e lembra só quem falta. Recado não é cobrança: assunto de mensalidade fica com quem cuida do financeiro."}}
 ```
 
 ### R4. `#dia` › linha "Recado", coluna "com": tirar o fim ", na ordem combinada de implantação".
 
 ---
 
-## F — Faltas seguidas visíveis para a equipe
+## F — Faltas seguidas visíveis para a equipe — ✅ PUBLICADO 19/12 (F1, F2 com a ressalva)
 
-**Liga quando:** o alerta de 3 faltas conferidas seguidas estiver no ar (junto da chamada conferida).
+**Tira a ressalva quando:** o alerta de 3 faltas conferidas seguidas estiver no ar (junto da chamada conferida).
 
 ### F1. `#papeis` › Direção (substitui o `<p>` atual)
 ```html
@@ -50,9 +55,9 @@ aprovados.
 
 ---
 
-## M — Matrícula pelo celular, com contrato e autorizações assinados
+## M — Matrícula pelo celular, com contrato e autorizações assinados — ✅ PUBLICADO 19/12 (M1 como card com mini-tela HTML, M2, M3 com a ressalva, M5; M4 — prints reais — espera a tela)
 
-**Liga quando:** a matrícula nova pelo link (1/3 Dados · 2/3 Documentos · 3/3 Revisão → assinatura eletrônica → Alunos ›
+**Tira a ressalva quando:** a matrícula nova pelo link (1/3 Dados · 2/3 Documentos · 3/3 Revisão → assinatura eletrônica → Alunos ›
 Matrículas com "Efetivar") estiver aprovada no colégio de exemplo. "Muda de ideia pelo app" espera também a ficha digital de quem
 já é aluno.
 
