@@ -104,7 +104,8 @@ blockquote{margin:0}
 @keyframes mp-entra{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
 @keyframes mp-item{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes mp-sai{to{opacity:0;transform:translateY(-8px)}}
-@media (max-width:440px){.logo img{width:150px}.barra .entrar{display:none}.barra .w{gap:8px;min-height:66px}}
+@media (max-width:440px){.logo img{width:138px}.barra .entrar{padding:0 10px;margin-left:0;text-decoration:underline;text-decoration-color:var(--am);text-decoration-thickness:2px;text-underline-offset:6px}.barra nav{gap:2px}.menu summary{padding:0 12px}.barra .w{gap:8px;min-height:66px}}
+@media (max-width:370px){.logo img{width:118px}.barra .entrar{padding:0 8px}.menu summary{gap:6px;padding:0 10px}}
 
 /* botões: pílula sóbria; amarelo nunca como fundo */
 .bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:99px;border:1px solid transparent;font:700 16.5px/1.2 var(--f);letter-spacing:.01em;text-decoration:none;text-align:center;transition:background .2s,color .2s,border-color .2s}
