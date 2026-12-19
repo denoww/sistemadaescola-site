@@ -7,7 +7,7 @@
 - Painel ao vivo: quem passou pela catraca, quem não veio e quem se atrasou. Também pode ficar na TV da secretaria.
 - Chamada montada pela entrada; o professor confere. Na Educação Infantil, a professora registra a entrada da turma de uma vez.
 - A secretaria libera quem o leitor não reconheceu e a saída dos pequenos, vendo quem pode buscar.
-- Chamada do mês em Excel e PDF; pendências do dia; faltas seguidas e limite de faltas visíveis só para a equipe; alerta de leitor fora do ar; feriados já no calendário.
+- Chamada do mês em Excel e PDF; pendências do dia; faltas seguidas visíveis só para a equipe; alerta de leitor fora do ar; feriados já no calendário.
 
 ## Família, notas e simulado
 - Aviso de entrada e saída à família pelo WhatsApp: nome e hora, sem foto, aos responsáveis indicados, nunca ao restrito.
@@ -17,13 +17,13 @@
 - Reunião online, relatório de desenvolvimento do Infantil, carômetro e calendário de provas.
 
 ## Outras frentes
-- Na ordem combinada de implantação com o colégio: matrícula e rematrícula pelo celular com contrato e autorizações assinados eletronicamente; recados pelo WhatsApp com "Estou ciente" e lembrete a quem falta; quadro de horários com verificador de conflitos; Censo Escolar; declarações (matrícula, frequência, transferência) com código de verificação, ficha de transferência e ata de resultados finais; pedidos pelo app; ocorrências; diário do professor; diário de bordo do Infantil (sem foto); folhas de redação; dependência; aviso à família de quanto o aluno precisa tirar na recuperação, quando a escola publica a nota do bimestre; aviso de não chegada, falta justificada, saída antecipada, lista de quem busca mantida pela família e histórico de entradas e saídas; integração com o app de comunicação que a família já usa; financeiro (boleto, PIX, baixa, nota fiscal, anuidade, bolsa, desconto de irmão, informe de IR, lembrete sem sanção); ponto eletrônico da equipe.
+- Na ordem combinada de implantação com o colégio: matrícula e rematrícula pelo celular com contrato e autorizações assinados eletronicamente; recados pelo WhatsApp com "Estou ciente" e lembrete a quem falta; quadro de horários com verificador de conflitos; Censo Escolar; declarações (matrícula, frequência, transferência) com código de verificação, ficha de transferência e ata de resultados finais; pedidos pelo app; ocorrências; diário do professor; diário de bordo do Infantil (sem foto); folhas de redação; dependência; aviso à família de quanto o aluno precisa tirar na recuperação, quando a escola publica a nota do bimestre; limite de faltas visível só para a equipe; chamada do aluno para a saída na TV da secretaria, com aviso sonoro; aviso de não chegada, falta justificada, saída antecipada, lista de quem busca mantida pela família e histórico de entradas e saídas; integração com o app de comunicação que a família já usa; financeiro (boleto, PIX, baixa, nota fiscal, anuidade, bolsa, desconto de irmão, informe de IR, lembrete sem sanção); ponto eletrônico da equipe.
 
 ## O que o sistema não faz
 - Não bloqueia aluno por mensalidade atrasada; a situação financeira fica só com a tesouraria e a direção.
 - Não funciona sem internet. Não manda foto no aviso. Não mostra quem está dentro da sala: mostra quem passou pela catraca.
 - Não monta o horário sozinho: confere os conflitos, e quem monta é a coordenação.
-- O alerta de faltas é só da equipe: não vai à família nem a órgão externo.
+- O alerta de faltas é interno da equipe.
 
 ## Privacidade
 - Autorização da família por finalidade; sem ela, o rosto não vai para o leitor; saiu da escola, o rosto é apagado.
