@@ -14,7 +14,7 @@
 - Matrícula digital: a secretaria convida a família por um link; a família preenche a ficha do aluno e dos responsáveis pelo celular, envia os documentos e assina o contrato, em nome do responsável indicado. A secretaria acompanha cada etapa e efetiva. Matrícula cancelada fica na lista de canceladas com o motivo, a data e quem cancelou, e o link da família para de valer.
 - Ano letivo: início e fim das aulas de cada ano; ele decide qual ano vale hoje, a turma de cada aluno e a entrada pelo rosto.
 - Quadro de horários: a coordenação monta o quadro de cada turma; o sistema confere professor em duas turmas no mesmo horário e a carga de cada disciplina; rascunho até publicar, e só publica sem conflito. Na ordem combinada de implantação, PDF por turma, por professor e geral.
-- Recados com "Estou ciente": para uma turma ou para a família de um aluno, pelo WhatsApp dos responsáveis; na tela, quem confirmou, quem falta, lembrete só a quem falta e a lista de quem falta impressa por turma.
+- Recados com "Estou ciente": para uma turma ou para a família de um aluno; a família confirma que leu; na tela, quem confirmou, quem falta e a lista de quem falta impressa por turma. Na ordem combinada de implantação, o envio do recado pelo WhatsApp dos responsáveis e o lembrete só a quem falta.
 
 ## Família, notas e simulado
 - Aviso de entrada e saída à família pelo WhatsApp: nome e hora, sem foto, aos responsáveis indicados, nunca ao restrito.
