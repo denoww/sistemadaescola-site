@@ -985,3 +985,35 @@ footer .nota{grid-column:1 / -1;border-top:1px solid rgba(255,255,255,.1);paddin
 /* revisão 19/12: o grupo "outras frentes" separado da vitrine por um fio */
 .vitrine + details.abre-desk{margin-top:clamp(56px,6vw,80px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--ln,#E3E9F1)}
 @media (max-width:600px){.vitrine + details.abre-desk{margin-top:40px;padding-top:24px}}
+
+/* Telas reais do sistema (21/12): tela Hoje, matrícula digital, ano letivo, quadro de horários */
+.frentes li.larga{grid-column:1/-1}
+.real-txt h3{font-size:clamp(21px,2vw,26px);line-height:1.2;letter-spacing:-.01em}
+.real-txt p{color:var(--mut);font-size:16.5px;line-height:1.65;margin-top:10px;max-width:68ch}
+.real-pe{font-size:13.5px;margin-top:18px}
+.reais-hoje{margin-top:clamp(56px,7vw,96px)}
+.reais-hoje .real-txt{margin-bottom:clamp(24px,3vw,36px)}
+.real-par{display:grid;grid-template-columns:minmax(0,600fr) minmax(0,504fr);gap:clamp(20px,3vw,40px);align-items:start;max-width:1120px}
+.real{padding-top:clamp(40px,5vw,64px);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--ln)}
+.vitrine-intro + .real{margin-top:0;border-top:0;padding-top:0}
+.real > .real-txt{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(24px,4vw,56px);align-items:start;margin-bottom:clamp(24px,3vw,36px)}
+.real > .real-txt p{margin-top:0}
+.real > figure.tela{max-width:1100px}
+.real-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.5vw,32px);align-items:start;max-width:1100px}
+.real-lado{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(24px,4vw,56px);align-items:start}
+.real-lado > .real-txt{display:block;margin-bottom:0}
+.real-lado > .real-txt p{margin-top:10px}
+@media (max-width:900px){
+  .real > .real-txt{grid-template-columns:minmax(0,1fr)}
+  .real-lado{grid-template-columns:minmax(0,1fr)}
+  .real-lado .mt{max-width:420px}
+}
+@media (max-width:760px){
+  .real-par{grid-template-columns:minmax(0,1fr);max-width:520px}
+  .real-trio{display:flex;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1 * var(--gut));padding:2px var(--gut) 12px;scroll-padding-inline:var(--gut)}
+  .real-trio > figure{flex:0 0 74%;scroll-snap-align:start}
+  .mov.js .real-trio .rv{transform:none}
+  .real-txt p{font-size:15.5px}
+}
+.real-duo{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px}
+@media (max-width:760px){.real-duo > figure{flex-basis:78%}}

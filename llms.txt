@@ -8,16 +8,23 @@
 - Chamada montada pela entrada; o professor confere. Na Educação Infantil, a professora registra a entrada da turma de uma vez.
 - A secretaria libera quem o leitor não reconheceu e a saída dos pequenos, vendo quem pode buscar.
 - Chamada do mês em Excel e PDF; pendências do dia; faltas seguidas visíveis só para a equipe; alerta de leitor fora do ar; feriados já no calendário.
+- Tela Hoje: cada entrada e saída do dia com hora, turma e quem registrou (o leitor ou a secretaria) e com quem o aluno saiu. Matrícula trancada aparece marcada; para liberar esse aluno, a tela pergunta antes e grava quem liberou.
+
+## Secretaria
+- Matrícula digital: a secretaria convida a família por um link; a família preenche a ficha do aluno e dos responsáveis pelo celular, envia os documentos e assina o contrato, em nome do responsável indicado. A secretaria acompanha cada etapa e efetiva. Matrícula cancelada fica na lista de canceladas com o motivo, a data e quem cancelou, e o link da família para de valer.
+- Ano letivo: início e fim das aulas de cada ano; ele decide qual ano vale hoje, a turma de cada aluno e a entrada pelo rosto.
+- Quadro de horários: a coordenação monta o quadro de cada turma; o sistema confere professor em duas turmas no mesmo horário e a carga de cada disciplina; rascunho até publicar, e só publica sem conflito. Na ordem combinada de implantação, PDF por turma, por professor e geral.
+- Recados com "Estou ciente": para uma turma ou para a família de um aluno, pelo WhatsApp dos responsáveis; na tela, quem confirmou, quem falta, lembrete só a quem falta e a lista de quem falta impressa por turma.
 
 ## Família, notas e simulado
 - Aviso de entrada e saída à família pelo WhatsApp: nome e hora, sem foto, aos responsáveis indicados, nunca ao restrito.
-- App da escola para secretaria, direção, professor e família (a família entra com um código, sem senha).
-- Notas e a conta do boletim pela regra da escola (média mínima, recuperação, arredondamento, período); a família só vê depois que a secretaria publica. Boletim no modelo do colégio. Regra de nota confirmada pela Direção e travada depois da primeira publicação.
+- App da escola para secretaria, direção, professor e família (a família entra com um código, sem senha), na ordem combinada de implantação.
+- Notas e a conta do boletim pela regra da escola (média mínima, recuperação, arredondamento, período); a família só vê depois que a secretaria publica. Boletim no modelo do colégio. Regra de nota confirmada pela Direção e travada depois da primeira publicação. Notas e boletim na ordem combinada de implantação.
 - Simulado sem leitora óptica: cartão impresso com nome e turma, corrigido pela foto do celular ou por scanner comum; dúvida vai para "Confira". A família não vê.
 - Reunião online, relatório de desenvolvimento do Infantil, carômetro e calendário de provas.
 
 ## Outras frentes
-- Na ordem combinada de implantação com o colégio: matrícula e rematrícula pelo celular com contrato e autorizações assinados eletronicamente; recados pelo WhatsApp com "Estou ciente" e lembrete a quem falta; quadro de horários com verificador de conflitos; Censo Escolar; declarações (matrícula, frequência, transferência) com código de verificação, ficha de transferência e ata de resultados finais; pedidos pelo app; ocorrências; diário do professor; diário de bordo do Infantil (sem foto); folhas de redação; dependência; aviso à família de quanto o aluno precisa tirar na recuperação, quando a escola publica a nota do bimestre; limite de faltas visível só para a equipe; chamada do aluno para a saída na TV da secretaria, com aviso sonoro; aviso de não chegada, falta justificada, saída antecipada, lista de quem busca mantida pela família e histórico de entradas e saídas; integração com o app de comunicação que a família já usa; financeiro (boleto, PIX, baixa, nota fiscal, anuidade, bolsa, desconto de irmão, informe de IR, lembrete sem sanção); ponto eletrônico da equipe.
+- Na ordem combinada de implantação com o colégio: rematrícula da turma inteira de uma vez; horário colado do Word ou do Excel; aulas do dia no app do professor e horário da turma no app da família; Censo Escolar; declarações (matrícula, frequência, transferência) com código de verificação, ficha de transferência e ata de resultados finais; pedidos pelo app; ocorrências; diário do professor; diário de bordo do Infantil (sem foto); folhas de redação; dependência; aviso à família de quanto o aluno precisa tirar na recuperação, quando a escola publica a nota do bimestre; limite de faltas visível só para a equipe; chamada do aluno para a saída na TV da secretaria, com aviso sonoro; aviso de não chegada, falta justificada, saída antecipada, lista de quem busca mantida pela família e histórico de entradas e saídas; integração com o app de comunicação que a família já usa; financeiro (boleto, PIX, baixa, nota fiscal, anuidade, bolsa, desconto de irmão, informe de IR, lembrete sem sanção); ponto eletrônico da equipe.
 
 ## O que o sistema não faz
 - Não bloqueia aluno por mensalidade atrasada; a situação financeira fica só com a tesouraria e a direção.
